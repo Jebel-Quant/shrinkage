@@ -50,7 +50,7 @@ Repository = "https://github.com/Jebel-Quant/shrinkage"
 
 [dependency-groups]
 test = [
-    "hypothesis>=6.170.33",
+    "hypothesis>=6.173.3",
     "pytest>=9.1.1",
 ]
 
