@@ -24,7 +24,7 @@ name = "shrinkage"
 dynamic = ["version"]
 description = "Linear and nonlinear shrinkage estimators for covariance matrices following Ledoit and Wolf"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = "Apache-2.0"
 authors = [
     { name = "Thomas Schmelzer", email = "thomas.schmelzer@gmail.com" },
@@ -35,7 +35,6 @@ classifiers = [
     # itself rejects any upload carrying a "Private ::" classifier -- two locks on
     # one decision. Do not drop it to "match the README": the README agrees.
     "Private :: Do Not Upload",
-    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
