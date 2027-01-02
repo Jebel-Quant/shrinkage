@@ -124,10 +124,13 @@ src/shrinkage/nonlinear/__init__.py  → tests/shrinkage/nonlinear/test___init__
 src/shrinkage/nonlinear/qis.py       → tests/shrinkage/nonlinear/test_qis.py
 ```
 
-`tests/test_rhiza_packaging.py` is the repo-level exception — and it is
-Rhiza-managed (listed in `.rhiza/template.lock`), so fix it upstream rather than
-editing it here. Shared fixtures live in `tests/conftest.py`; `tests/resources/`
-is empty apart from its `.gitkeep`.
+The repo-level tests sit outside this mirror. `tests/test_readme.py` runs each
+`pycon` example in `README.md` as a separate doctest. Rhiza manages
+`tests/test_rhiza_imports.py` and `tests/test_rhiza_packaging.py` (listed in
+`.rhiza/template.lock`), so fix those two upstream.
+
+Shared fixtures live in `tests/conftest.py`. `tests/resources/` is empty apart
+from its `.gitkeep`.
 
 Because these are estimators, prefer properties over golden numbers where you
 can: symmetry, positive-definiteness, and the limiting cases (shrinkage
