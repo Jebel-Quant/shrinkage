@@ -87,7 +87,7 @@ every task the pinned CLI knows, plus anything `local.mk` adds.
 - `make deps` — deptry unused/missing dependency analysis
 - `make security` — the bandit scan
 - `make license` — fail on GPL/LGPL/AGPL
-- `make rhiza-test` — the rhiza repository checks, from `pytest-rhiza==0.9.0`
+- `make rhiza-test` — the rhiza repository checks
 - `make all` — the gate set CI runs
 
 Do not reach for `make mutation`. The task still exists in the CLI, but rhiza
